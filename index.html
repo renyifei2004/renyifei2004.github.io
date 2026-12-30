@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yifei Ren · 任亦菲</title>
+  <meta name="description" content="Yifei Ren (任亦菲), master’s student at Tsinghua University and intern at MemTensor. Research interests, experience and awards.">
+  <link rel="icon" href="assets/yr.svg" type="image/svg+xml">
+  <script>
+    try {
+      if (localStorage.getItem('yifei-language') === 'zh-CN') document.documentElement.lang = 'zh-CN';
+      if (localStorage.getItem('yifei-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="container bar">
+    <div class="social">
+      <a href="mailto:renyf26@mails.tsinghua.edu.cn" title="renyf26@mails.tsinghua.edu.cn" aria-label="Email · renyf26@mails.tsinghua.edu.cn">
+        <svg viewBox="0 0 28 24" aria-hidden="true"><path d="M2.5 2h23A2.5 2.5 0 0 1 28 4.5v1L15.1 15a2 2 0 0 1-2.2 0L0 5.5v-1A2.5 2.5 0 0 1 2.5 2ZM0 8l11.6 8.4a4 4 0 0 0 4.8 0L28 8v11.5a2.5 2.5 0 0 1-2.5 2.5h-23A2.5 2.5 0 0 1 0 19.5Z"/></svg>
+      </a>
+      <a href="https://openreview.net/profile?id=%7E%E4%BB%BB%E4%BA%A6%E8%8F%B21" aria-label="OpenReview" title="OpenReview" target="_blank" rel="noopener">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M1 4q7-1.5 12 2v18q-5-3.5-12-2V4Zm26 0q-7-1.5-12 2v18q5-3.5 12-2V4Z"/></svg>
+      </a>
+      <a href="https://github.com/renyifei2004" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.45 11.45 0 0 0-3.62 22.31c.58.1.79-.25.79-.56v-2.13c-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.02 1.75 2.68 1.24 3.34.95.11-.74.41-1.25.74-1.54-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.15 1.17a11 11 0 0 1 5.74 0c2.19-1.48 3.15-1.17 3.15-1.17.63 1.58.24 2.75.12 3.04.73.8 1.17 1.83 1.17 3.08 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.06.78 2.14v3.12c0 .31.21.67.8.56A11.45 11.45 0 0 0 12 .8Z"/></svg>
+      </a>
+    </div>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 6h22M1 12h22M1 18h22" stroke="currentColor" fill="none" stroke-width="1.9"/></svg>
+    </button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about" aria-current="location"><span class="en">About</span><span class="zh">关于我</span></a>
+      <a href="#education"><span class="en">Education</span><span class="zh">教育经历</span></a>
+      <a href="#internship"><span class="en">Internship</span><span class="zh">实习</span></a>
+      <a href="#awards"><span class="en">Awards</span><span class="zh">获奖</span></a>
+      <a href="#publications"><span class="en">Publications</span><span class="zh">论文</span></a>
+      <button id="language" type="button" hidden><span class="en" lang="zh-CN">中文</span><span class="zh" lang="en">EN</span></button>
+      <button id="theme" type="button" hidden>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 1.6a10.7 10.7 0 1 0 8 16.2A10.3 10.3 0 0 1 14.5 1.6Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 0v4m0 16v4M0 12h4m16 0h4M3.5 3.5l3 3m11 11 3 3m0-17-3 3m-11 11-3 3" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section id="about" aria-labelledby="name">
+    <h1 id="name">Yifei Ren <span lang="zh-CN">任亦菲</span></h1>
+    <figure>
+      <button class="frame" type="button" aria-label="View graduation photo" aria-haspopup="dialog" aria-controls="portrait">
+        <img src="assets/yifei-ren.jpg" alt="Yifei Ren at graduation" width="1440" height="2160" fetchpriority="high">
+      </button>
+      <figcaption><span class="en">Tsinghua, China</span><span class="zh">中国 · 清华大学</span> &nbsp;·&nbsp; she/her</figcaption>
+    </figure>
+    <div class="intro">
+      <p class="en">I am a master’s student at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a> and a research intern at <a href="https://memtensor.com/">MemTensor</a>. I earned my bachelor’s degree in Automation from <a href="https://en.whu.edu.cn/">Wuhan&nbsp;University</a>.</p>
+      <p class="zh">我叫任亦菲，目前在<a href="https://www.tsinghua.edu.cn/">清华大学</a>攻读硕士学位，同时在 <a href="https://memtensor.com/">MemTensor</a> 从事参数化记忆架构研究。本科毕业于<a href="https://www.whu.edu.cn/">武汉大学</a>自动化专业。</p>
+    </div>
+    <section id="research" aria-labelledby="research-title">
+      <h2 id="research-title" class="visually-hidden"><span class="en">Research Interest</span><span class="zh">研究方向</span></h2>
+      <p class="en">My research interests include language model agents, agentic reinforcement learning, parametric memory, and recursive self-improvement. I am particularly interested in how agents learn from feedback and reuse what they learn on new tasks.</p>
+      <p class="zh">我的研究方向包括语言模型智能体、智能体强化学习、参数化记忆和递归自我改进。我尤其关注智能体如何从反馈中学习，并把积累的经验用于新的任务。</p>
+    </section>
+    <div class="reach">
+      <p class="en">For research discussions or collaboration, feel free to email me at <a href="mailto:renyf26@mails.tsinghua.edu.cn">renyf26@mails.tsinghua.edu.cn</a>.</p>
+      <p class="zh">欢迎交流研究想法或探讨合作，邮箱为 <a href="mailto:renyf26@mails.tsinghua.edu.cn">renyf26@mails.tsinghua.edu.cn</a>。</p>
+    </div>
+  </section>
+
+  <section id="education" aria-labelledby="education-title">
+    <h2 id="education-title"><span class="en">Education</span><span class="zh">教育经历</span></h2>
+    <ul>
+      <li class="affiliation">
+        <div class="logo"><img class="seal" src="assets/tsinghua.svg" alt="" width="62" height="62"></div>
+        <div class="institution">
+          <a class="en" href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>
+          <a class="zh" href="https://www.tsinghua.edu.cn/">清华大学</a>
+          <p class="en">Master’s in Big Data Technology and Engineering</p>
+          <p class="zh">大数据技术与工程 · 硕士研究生</p>
+        </div>
+        <span class="period">
+          <time datetime="2026-08"><span class="en">Aug 2026</span><span class="zh">2026.08</span></time> – <time datetime="2028-06"><span class="en">Jun 2028</span><span class="zh">2028.06</span></time>
+        </span>
+      </li>
+      <li class="affiliation">
+        <div class="logo"><img class="seal" src="assets/wuhan.png" alt="" width="62" height="62"></div>
+        <div class="institution">
+          <a class="en" href="https://en.whu.edu.cn/">Wuhan University</a>
+          <a class="zh" href="https://www.whu.edu.cn/">武汉大学</a>
+          <p class="en">Bachelor’s in Automation</p>
+          <p class="zh">自动化 · 本科</p>
+        </div>
+        <span class="period">
+          <time datetime="2022-08"><span class="en">Aug 2022</span><span class="zh">2022.08</span></time> – <time datetime="2026-06"><span class="en">Jun 2026</span><span class="zh">2026.06</span></time>
+        </span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="internship" aria-labelledby="internship-title">
+    <h2 id="internship-title"><span class="en">Internship</span><span class="zh">实习经历</span></h2>
+    <div class="affiliation">
+      <div class="logo">
+        <span class="wordmark"><img src="assets/memtensor.png" alt="" width="547" height="365"></span>
+      </div>
+      <div class="institution">
+        <a href="https://memtensor.com/"><span class="zh">记忆张量 </span>MemTensor</a>
+        <p class="en">Research Intern, Parametric Memory Architecture</p>
+        <p class="zh">参数化记忆架构研究型实习生</p>
+      </div>
+      <span class="period">2026–2027</span>
+    </div>
+  </section>
+
+  <section id="awards" aria-labelledby="awards-title">
+    <h2 id="awards-title"><span class="en">Contests and Awards</span><span class="zh">竞赛与荣誉</span></h2>
+    <ul>
+      <li class="entry competition">
+        <time class="date" datetime="2024">2024</time>
+        <div>
+          <strong class="en">National Grand Prize, 19th Challenge Cup</strong>
+          <strong class="zh">第十九届「挑战杯」全国大学生课外学术科技作品竞赛 · 国家级特等奖</strong>
+          <p class="en">Water Blueprint (水蓝图), an AI tool for reviewing hydraulic engineering drawings</p>
+          <p class="zh">「揭榜挂帅」专项赛，水蓝图——人工智能助力水利工程图纸数字化审查软件</p>
+          <a class="source" href="https://news.whu.edu.cn/info/1007/471437.htm" target="_blank" rel="noopener"><span class="en">Results</span><span class="zh">获奖公示</span></a>
+        </div>
+      </li>
+      <li class="entry competition">
+        <time class="date" datetime="2024">2024</time>
+        <div>
+          <strong class="en">National First Prize, China Undergraduate Mathematical Contest in Modeling</strong>
+          <strong class="zh">全国大学生数学建模竞赛 · 国家级一等奖</strong>
+          <p class="en">Wuhan University</p><p class="zh">武汉大学</p>
+          <a class="source" href="https://www.mcm.edu.cn/upload_cn/node/733/4rFKQqyT96ee1e63dd8d2408e56df8b2ec172125.pdf#page=4" target="_blank" rel="noopener"><span class="en">Results (PDF)</span><span class="zh">获奖名单 (PDF)</span></a>
+        </div>
+      </li>
+      <li class="entry scholarship">
+        <span class="date">2022–2025</span>
+        <div><strong class="en">National Scholarship</strong><strong class="zh">国家奖学金</strong>
+          <p>2022–2023, 2023–2024, 2024–2025</p>
+        </div>
+      </li>
+      <li class="entry scholarship">
+        <span class="date">2022–2025</span>
+        <div><strong class="en">First-Class University Scholarship</strong><strong class="zh">校级甲等奖学金</strong>
+          <p>2022–2023, 2023–2024, 2024–2025</p>
+        </div>
+      </li>
+      <li class="entry">
+        <span class="date"><span class="en">WHU</span><span class="zh">武汉大学</span></span>
+        <div><strong class="en">University Model Student</strong><strong class="zh">校级三好学生标兵</strong>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="publications" aria-labelledby="publications-title">
+    <h2 id="publications-title"><span class="en">Publications</span><span class="zh">论文成果</span></h2>
+    <!-- Add papers here after publication. -->
+    <p><a href="https://openreview.net/profile?id=%7E%E4%BB%BB%E4%BA%A6%E8%8F%B21" target="_blank" rel="noopener"><span class="en">My OpenReview profile</span><span class="zh">我的 OpenReview 主页</span></a></p>
+  </section>
+</main>
+<footer>© Copyright 2026 Yifei Ren.</footer>
+<dialog id="portrait">
+  <button type="button" aria-label="Close">×</button>
+</dialog>
+</body>
+</html>

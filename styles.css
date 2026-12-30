@@ -1,0 +1,123 @@
+@font-face {
+  font-family: Roboto;
+  src: url(assets/fonts/roboto.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --bg: #fff;
+  --fg: #080808;
+  --muted: #666;
+  --link: #187ecf;
+  --edge: #e6e6e6;
+  --shadow: 0 2px 7px rgba(0,0,0,.28);
+  scroll-padding-top: 76px;
+  scroll-behavior: smooth;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1c1c1d;
+  --fg: #f1f1f1;
+  --muted: #b9b9be;
+  --link: #80c1ff;
+  --edge: #39393c;
+  --shadow: 0 2px 7px #0007;
+}
+* {box-sizing: border-box}
+body {margin: 0; color: var(--fg); background: var(--bg); font: 300 16px/1.5 Roboto, "PingFang SC", "Microsoft YaHei", sans-serif}
+:root[lang=en] .zh, :root[lang=zh-CN] .en, [hidden] {display: none !important}
+:root[lang=zh-CN] main {line-height: 1.72}
+.container {max-width: 800px; margin: auto; padding-inline: 15px}
+p, h1, h2, figure, ul {margin: 0}
+ul {padding: 0; list-style: none}
+p {margin-bottom: 16px}
+strong {font-weight: 450}
+a {color: var(--link); text-decoration: none}
+a:hover {text-decoration: underline}
+button {font: inherit; border: 0; padding: 0; color: inherit; background: none; cursor: pointer}
+a:focus-visible, button:focus-visible {outline: 2px solid var(--link); outline-offset: 4px}
+svg {fill: currentColor; display: block; width: 1em; height: 1em}
+
+header {position: fixed; z-index: 4; inset: 0 0 auto; border-bottom: 1px solid var(--edge); background: var(--bg)}
+.bar, nav, .social, nav a, nav button, .social a {display: flex; align-items: center}
+.bar {height: 57px; justify-content: space-between}
+.social {font-size: 27px; gap: 7px}
+.social a {height: 42px; color: var(--fg); text-decoration: none}
+.social a:nth-child(2) {font-size: 23px}
+nav a, nav button {color: var(--fg); min-height: 40px; padding-inline: 8px; line-height: 24px; text-decoration: none}
+nav a[aria-current] {color: var(--link); font-weight: 400}
+nav a:hover, nav button:hover, .social a:hover {color: var(--link); text-decoration: none}
+#language {font-size: 14px}
+#theme {width: 27px; font-size: 16px; padding: 0 0 0 10px}
+#menu {display: none}
+:root:not([data-theme=dark]) .sun, :root[data-theme=dark] .moon {display: none}
+main.container {padding-top: 106px; padding-bottom: 71px}
+h1, h2 {font-weight: 300; line-height: 1.2; letter-spacing: -.015em}
+h1 {font-size: 40px; margin-bottom: 16px}
+h1 span {font-size: .65em; font-weight: 300; margin-left: 5px; letter-spacing: .035em}
+h2 {font-size: 32px; margin-bottom: 17px}
+.visually-hidden {position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap}
+#about {display: flow-root; scroll-margin-top: 30px}
+figure {float: right; width: 30%; margin: 0 0 12px 18px}
+.frame {display: block; width: 100%; border-radius: 4px; box-shadow: var(--shadow); cursor: zoom-in; overflow: hidden}
+.frame img {display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center 25%}
+figcaption {margin-top: 7px; text-align: center; color: var(--muted); font-size: 13px}
+.reach a {overflow-wrap: anywhere}
+main > section + section {margin-top: 28px}
+#education {margin-top: 12px}
+.affiliation {display: grid; grid-template-columns: 17.32% minmax(0, 1fr) auto; align-items: center; break-inside: avoid}
+.affiliation + .affiliation {margin-top: 20px}
+.logo {width: min(108px, 88%); display: grid; place-items: center}
+.seal {display: block; width: 62px; height: 62px; border-radius: 50%; background: white; object-fit: cover}
+[data-theme=dark] .seal {box-shadow: 0 0 0 2px white}
+/* Display the logo region of the supplied 547 × 365 image at its original aspect ratio. */
+.wordmark {position: relative; display: block; width: 100%; aspect-ratio: 410/130; overflow: hidden; border-radius: 3px}
+.wordmark img {position: absolute; width: calc(100% * 547 / 410); height: auto; left: calc(-100% * 72 / 410); top: calc(-100% * 112 / 130)}
+.institution a {font-weight: 450}
+.institution p {margin: 2px 0 0; text-wrap: pretty}
+.period {white-space: nowrap; align-self: start; margin: 6px 0 0 18px; color: var(--muted); font-variant-numeric: tabular-nums; font-size: 15px; font-weight: 400}
+#internship .period {margin-top: 0}
+.entry {display: grid; grid-template-columns: 17.32% 1fr; align-items: start; margin-bottom: 21px}
+.entry:last-child {margin-bottom: 0}
+.entry p {margin: 0; text-wrap: pretty}
+.entry .date {justify-self: start; background: #727880; color: #fff; box-shadow: var(--shadow); font: 700 12px/18px Roboto,sans-serif; padding: 0 13px; border-radius: 2px; margin-top: 4px; white-space: nowrap}
+.competition .date {background: #004482}
+.scholarship .date {background: #197568}
+.source {display: inline-block; font-size: 10px; line-height: 24px; font-weight: 450; border: 1px solid var(--fg); border-radius: 2px; color: var(--fg); padding: 0 15px; text-transform: uppercase; margin-top: 6px}
+.source:hover {background: var(--fg); color: var(--bg); text-decoration: none}
+footer {position: fixed; inset: auto 0 0; height: 35px; color: #fff; font-size: 12px; line-height: 35px; text-align: center; background: #1c1c1c; border-top: 1px solid #ffffff10}
+dialog {padding: 0; border: 0; max-height: 92dvh; max-width: 94vw; border-radius: 5px}
+dialog::backdrop {background: #000b}
+dialog img {max-width: 94vw; max-height: 92dvh; height: auto; width: auto; display: block}
+dialog button {position: absolute; right: 10px; top: 10px; font-size: 26px; background: #fffe; color: #111; border-radius: 50%; width: 40px; height: 40px; line-height: 1}
+html:has(dialog[open]) {overflow: hidden}
+@media screen and (max-width: 700px) {
+  #menu {display: grid; width: 48px; height: 42px; font-size: 24px; place-items: center}
+  nav {position: absolute; inset: 100% 0 auto; padding: 8px 15px 14px; background: var(--bg); border-block: 1px solid var(--edge); box-shadow: 0 6px 10px #0001; flex-direction: column; align-items: stretch}
+  .bar:has(#menu[aria-expanded=false]) nav {display: none}
+  nav a, nav button {padding-inline: 0; min-height: 41px}
+  #theme {width: 100%; padding: 0}
+  figure {float: none; width: min(100%, 370px); margin: 0 auto 16px}
+  .affiliation {grid-template-columns: 108px 1fr}
+  .logo {grid-row: 1 / span 2; width: 92px}
+  .seal {width: 56px; height: 56px}
+  .period {grid-column: 2; margin: 2px 0 0; font-size: 14px}
+  #internship .period {margin-top: 2px}
+  .entry {grid-template-columns: 109px 1fr}
+  .entry .date {padding-inline: 10px}
+  .entry p {font-size: 15px}
+}
+@media screen and (max-width: 480px) {
+  .affiliation {grid-template-columns: 96px 1fr}
+  .logo {width: 83px}
+  .institution p {font-size: 15px}
+  .entry {display: block}
+  .entry .date {display: inline-block; margin: 0 0 8px}
+  h2 {font-size: 30px}
+}
+@media (prefers-reduced-motion: reduce) {:root {scroll-behavior: auto}}
+@media print {
+  header, footer, dialog {display: none}
+  main.container {padding: 0}
+  .entry {break-inside: avoid}
+}
